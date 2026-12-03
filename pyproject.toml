@@ -1,8 +1,7 @@
 [tool.poetry]
 name = "whoami_bot"
 version = "0.1.0"
-description = ""
-authors = ["Your Name <you@example.com>"]
+description = "A multiplayer party game bot for Telegram group chats."
 license = "GPL-3.0"
 readme = "README.md"
 package-mode = false
@@ -25,6 +24,9 @@ alembic = "^1.17.0"
 psycopg2 = "^2.9.11"
 apscheduler = "^3.11.1"
 
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.17.6"
 
 [build-system]
 requires = ["poetry-core"]
