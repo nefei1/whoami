@@ -1,4 +1,4 @@
-start = 👋 <b>Доброго времени суток!</b> С помощью этого бота вы можете поиграть в игру <b>"Кто я?"</b> — угадай роль, которую тебе загадали другие!
+start = 👋 <b>Привет!</b> С помощью этого бота вы можете поиграть в игру <b>"Кто я?"</b> — угадай роль, которую тебе загадали другие!
 
     <b>👑 Команды для администраторов:</b>
 
@@ -44,7 +44,8 @@ join_game_button = 🔔 Присоединиться к игре
 join_game_reg = <b>🕹 Идёт набор в игру</b>
 
     🔢 Количество игроков: <code>{ $quan }</code><code>/</code><code>{ $max_quan }</code>
-    👤 Игроки: { $players }
+    👤 Игроки:
+    { $players }
 
     ⏳ Время до старта: <code>{ $time }</code>
 
@@ -82,16 +83,17 @@ discuss_about_word = 💬 <b>Обсудите, какую роль вы буде
 
 role = { $br }<b>🎯 Вы предложили роль: <code>{ $role }</code></b>
 
-suggested = { $br }<b>📌 Предложенные роли:</b> <code>{ $roles }</code>
+suggested = { $br }<b>📌 Предложенные роли:</b>
+    <code>{ $roles }</code>
 
-guess_word = <b>🧩 Предложите свою роль игроку { $player }</b>{ $suggested }{ $role }
+suggest_role = <b>🧩 Предложите свою роль игроку { $player }</b>{ $suggested }{ $role }
 
     ⏩ <b>Голоса для пропуска этапа:</b> <code>{ $skipped }</code><code>/</code><code>{ $need_to_skip }</code> 
     <b><i>⏳ Время этапа предложений: <code>{ $time }</code></i></b>
 
     <i>Чтобы предложить роль — ответьте на это сообщение</i>
 
-cannot_skip_guessing_stage_without_roles = ❌ Нельзя пропустить этап предложений, не предложив ни одной роли
+cannot_skip_submission_stage_without_roles = ❌ Нельзя пропустить этап предложений, не предложив ни одной роли
 
 vote = { $br }<b>🗳 Вы проголосовали за роль: <code>{ $vote }</code></b>
 
@@ -162,7 +164,7 @@ yes_answer = Да ✅
 
 no_answer = Нет ❌
 
-none_answer = Нету ответа
+none_answer = Нет ответа
 
 does_not_matter_answer = Не имеет значения. Задайте другой вопрос 🤷
 
@@ -195,7 +197,7 @@ chat_settings = ⚙️ <b>Настройки чата
     🗳 Этап голосования: <code>{ $voting_stage }</code>
 
     💬 Время этапа обсуждения: { $discussing_time }
-    🤔 Время этапа предложений: { $guessing_time }
+    🤔 Время этапа предложений: { $submission_time }
     🗳 Время этапа голосования: { $voting_time }
     
     ✅ Кол-во "Да" для перехода хода: <code>{ $max_yes }</code></b>
@@ -220,7 +222,7 @@ voting_stage_button = 🗳 Этап голосования
 
 discussing_time_button = 💬 Обсуждение
 
-guessing_time_button = 🤔 Предложения
+submission_time_button = 🤔 Предложения
 
 voting_time_button = 🗳 Голосование
 
@@ -238,17 +240,17 @@ chat_timer_choose = ⏱️ <b>Выберите таймер регистраци
     
     Сейчас: { $timer }</b>
 
-discussing_time_choose = 💬 <b>Выберите длительность стадии обсуждения 
+discussing_time_choose = 💬 <b>Выберите длительность этапа обсуждения 
     
     Сейчас: { $time }</b>
 
-guessing_time_choose = <b>🤔 Выберите длительность стадии предложений 
+submission_time_choose = <b>🤔 Выберите длительность этапа предложений 
     
     Сейчас: { $time }</b>
 
-voting_time_choose = 🗳 <b>Выберите длительность стадии голосования 
+voting_time_choose = 🗳 <b>Выберите длительность этапа голосования 
     
-    Cейчас: { $time }</b>
+    Сейчас: { $time }</b>
 
 setting_choosen = Вы выбрали { $setting }
 
@@ -266,11 +268,11 @@ top_total_games = 🎮 <b>Топ по сыгранным играм</b>
     
     { $top }
 
-top_most_questions = ❓ <b>Топ по наибольшему числу вопросов за игру</b>
+top_most_questions = ❓ <b>Топ по наибольшему количеству вопросов за игру</b>
     
     { $top }
 
-top_less_questions = 🤔 <b>Топ по наименьшему числу вопросов за игру</b>
+top_less_questions = 🤔 <b>Топ по наименьшему количеству вопросов за игру</b>
     
     { $top }
 
@@ -289,8 +291,8 @@ user_personal_statistic = 🧾 <b>Ваша личная статистика</b>
     🎮 <b>Игр сыграно:</b> <code>{ $games  }</code>
     🏆 <b>Побед:</b> <code>{ $wins }</code>
     
-    ❓ <b>Большее количество вопросов за игру:</b> <code>{ $most_questions }</code>
-    🤔 <b>Меньшее количество вопросов за игру:</b> <code>{ $less_questions }</code>
+    ❓ <b>Наибольшее количество вопросов за игру:</b> <code>{ $most_questions }</code>
+    🤔 <b>Наименьшее количество вопросов за игру:</b> <code>{ $less_questions }</code>
 
 user_chat_statistic = 🧾 <b>Ваша статистика в этом чате</b>
 
@@ -306,4 +308,4 @@ user_chat_statistic_button = 💬 Статистика в чате
 
 not_your_button = ❌ Это не ваша кнопка
 
-banned_bot = ❌ { $username }, Чтобы пользоваться ботом нужно его разблокировать
+bot_blocked = ❌ { $username }, чтобы пользоваться ботом, разблокируйте его в личных сообщениях
